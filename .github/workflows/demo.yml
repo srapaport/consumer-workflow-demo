@@ -1,0 +1,11 @@
+name: Demo Workflow
+on: 
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Use vulnerable action
+        uses: srapaport/vulnerable-action-demo@v1.0
